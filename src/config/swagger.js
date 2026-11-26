@@ -9,6 +9,10 @@ const swaggerDocument = {
     {
       url: "http://localhost:3000",
       description: "Servidor local de desarrollo"
+    },
+    {
+      url: "https://ft81-production.up.railway.app",
+      description: "Servidor railway productivo"
     }
   ],
   tags: [
