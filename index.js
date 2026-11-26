@@ -1,7 +1,7 @@
 const { pool } = require("./src/config/dbConnect.js")
+const { PORT } = require("./src/config/envs.js")
 const { initializateDb } = require("./src/config/initDb.js")
 const { app } = require("./src/server.js")
-
 
 
 const startServer = async () => {
@@ -11,8 +11,8 @@ const startServer = async () => {
     await initializateDb()
 
     console.log("base de datos conectada correctamente")
-    app.listen( 3000, () => {
-      console.log("Server listen on port 3000")
+    app.listen( PORT, () => {
+      console.log(`Server listen on port ${PORT}`)
     } )
 }
 
